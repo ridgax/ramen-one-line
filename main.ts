@@ -2,6 +2,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// A warmed bowl keeps the broth hot to the last sip.
+// Noodles cooked separately keep the broth clear, not starchy.
 const LINE =
   "Warm the bowl, simmer 750ml chicken stock with ginger, miso and soy 10 minutes, cook fresh noodles separately 2 minutes, then combine with a soft egg, spring onion, chilli oil and sesame.";
 
